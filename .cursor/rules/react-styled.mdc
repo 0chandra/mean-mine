@@ -1,0 +1,38 @@
+---
+alwaysApply: true
+---
+
+const preferFunctionalComponents = true;
+
+**Its a react-native (+typescript) app that uses global theme to style components using emotion**
+
+For every module, follw the following > 
+1. there should be an index.ts or index.tsx file that exports everything that directory needs to export, i.e. components directory will have its own index.ts which will export all the components that it has, on top of it every component directory will have their own index.tsx which will export the components. The same should be followed for all the modules in this project.
+
+For every component Follow the following folder structure >
+1. All the common components should be in package `packages/core/components/{COMPONENT_NAME}`. For each component there should be one `index.tsx` (which is actual components code and the interface), one `styles.ts` (which contains all the styled components needed for this component)
+2. Interfaces should be at the top of the component. 
+3. export should happen after the component, all the exports should happen from the index file only. This goes for all modules.
+
+// Styled Components best practices
+
+const styledComponentsBestPractices = [
+  "Implement a global theme using ThemeProvider",
+  "Create reusable styled components",
+  "Use props for dynamic styling",
+  "use only object based styles and not string literals for styled components",
+  "Utilize CSS helper functions like css`` when needed",
+];
+
+// Additional instructions
+
+const additionalInstructions = `
+1. Use proper naming conventions for styled components (e.g., StyledButton)
+2. Implement a consistent theming system
+3. Use CSS-in-JS for all styling needs
+4. Utilize styled-components' attrs method for frequently used props
+5. Implement proper TypeScript support for styled-components
+6. Use the css prop for conditional styling when appropriate
+7. Follow the styled-components documentation for best practices
+8. If there is any need to create a common component, make sure t
+`;
